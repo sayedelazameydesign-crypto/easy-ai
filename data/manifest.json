@@ -6,15 +6,9 @@
   "redactions": 0,
   "with_content": 0
  },
- "generated_at": "2026-12-24T01:26:20Z",
+ "generated_at": "2026-12-24T08:48:52Z",
  "generator": "easy-ai-sync/1.0.0",
  "history": [
-  {
-   "files": 0,
-   "generated_at": "2026-11-17T13:21:22Z",
-   "run_id": "20261117T132122Z",
-   "status": "not_configured"
-  },
   {
    "files": 0,
    "generated_at": "2026-11-17T22:20:22Z",
@@ -602,6 +596,12 @@
    "generated_at": "2026-12-23T20:39:35Z",
    "run_id": "20261223T203935Z",
    "status": "not_configured"
+  },
+  {
+   "files": 0,
+   "generated_at": "2026-12-24T01:26:20Z",
+   "run_id": "20261224T012620Z",
+   "status": "not_configured"
   }
  ],
  "last_good_run": {
@@ -618,7 +618,7 @@
  "notes": [
   "half-configured credentials are treated as not configured (gateway rule) — nothing was attempted"
  ],
- "run_id": "20261224T012620Z",
+ "run_id": "20261224T084852Z",
  "scan_findings": [],
  "schema": 1,
  "source": {
